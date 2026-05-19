@@ -1,0 +1,180 @@
+body {
+    font-family: Nimbus Roman Regular, serif,sans-serif;
+    color: #ffffff;
+    font-weight: bolder;
+    background-color: #48baf1;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    overflow-x: hidden;
+
+    text-align: center;
+
+    margin: 0;
+    min-height: 100vh;
+
+}
+body::before {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,0.25);
+
+    z-index: -1;
+}
+
+.top {
+    height: 10vh;
+}
+.mid {
+    min-height: 80vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    transition: 0.2s ease;
+}
+button:hover {
+    transform: translateY(-2px);
+}
+.main-button {
+    width: 100%;
+
+    padding: 0.8rem;
+
+    margin-top: 1rem;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #2e7edb;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+.main-button:hover {
+    background-color: #1d65b8;
+}
+.secondary-button {
+    margin-top: 1rem;
+
+    padding: 0.7rem 1rem;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #557799;
+
+    color: white;
+
+    cursor: pointer;
+}
+.landing-buttons {
+    margin-top: 2rem;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1rem;
+}
+
+#bg-video {
+    position: fixed;
+
+    right: 0;
+    bottom: 0;
+    /*inset: 0;*/
+
+    min-width: 100%;
+    min-height: 100%;
+
+    object-fit: cover;
+
+    z-index: -2;
+    /*filter:
+        blur(2px);
+        brightness(0.8);*/
+}
+
+.switch-page {
+    margin-top: 1rem;
+}
+.switch-page a {
+    color: #163f70;
+
+    text-decoration: none;
+}
+.switch-page a:hover {
+    text-decoration: underline;
+}
+
+.card {
+    width: 400px;
+
+    background: rgba(180, 220, 255, 0.25);
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 20px;
+
+    padding: 2rem;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+
+    backdrop-filter: blur(5px);
+}
+.form-group {
+    margin-bottom: 1rem;
+
+    display: flex;
+    flex-direction: column;
+
+    text-align: left;
+}
+.input-field {
+    margin-top: 0.3rem;
+
+    padding: 0.7rem;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 1rem;
+}
+#weather-result {
+    margin-top: 2rem;
+
+    text-align: left;
+}
+/* =========================
+   ERROR MESSAGE SYSTEM
+   ========================= */
+
+.error-text {
+    color: #ff4d4d;
+    margin-top: 0.5rem;
+    font-weight: bold;
+    text-align: left;
+}
+
+.success-text {
+    color: #4dff88;
+    margin-top: 0.5rem;
+    font-weight: bold;
+    text-align: left;
+}

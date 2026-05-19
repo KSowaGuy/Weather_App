@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="assets/Weather_App_Icon_48x48.png">
+    <title>Login | Weather App</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script defer src="js/api.js"></script>
+    <script defer src="js/auth.js"></script>
+
+
+</head>
+
+<body>
+
+<header class="top">
+</header>
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="assets/Cloud_Looping_Background.mp4" type="video/mp4">
+</video>
+
+<main class="mid">
+
+    <section class="card">
+
+        <h2>Login</h2>
+        <div id="auth-error" class="error-text"></div>
+        <form id="login-form">
+
+            <div class="form-group">
+                <label for="username">Username</label>
+
+                <input
+                        class="input-field"
+                        type="text"
+                        id="username"
+                        name="username"
+                        required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+
+                <input
+                        class="input-field"
+                        type="password"
+                        id="password"
+                        name="password"
+                        required
+                >
+            </div>
+
+            <button class="main-button" type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <p class="switch-page">
+            Don't have an account?
+            <a href="register.html">Register</a>
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="bot">
+</footer>
+
+</body>
+</html>

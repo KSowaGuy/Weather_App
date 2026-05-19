@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="assets/Weather_App_Icon_48x48.png">
+    <title>Dashboard | Weather App</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script defer src="js/api.js"></script>
+    <script defer src="js/auth.js"></script>
+    <script defer src="js/weather.js"></script>
+
+</head>
+
+<body>
+
+<header class="top">
+</header>
+<video autoplay muted loop playsinline id="bg-video">
+    <source src="assets/Cloud_Looping_Background.mp4" type="video/mp4">
+</video>
+
+<main class="mid">
+
+    <section class="card">
+
+        <h2>Search Weather</h2>
+
+        <form id="weather-form">
+
+            <div class="form-group">
+
+                <label for="city">
+                    City
+                </label>
+
+                <input
+                        class="input-field"
+                        type="text"
+                        id="city"
+                        name="city"
+                        placeholder="Enter city"
+                        required
+                >
+
+            </div>
+
+            <button class="main-button" type="submit">
+                Search
+            </button>
+
+        </form>
+
+        <div id="weather-result">
+
+            <h3>Weather Result</h3>
+
+            <p>City: --</p>
+
+            <p>Temperature: --</p>
+
+            <p>Description: --</p>
+
+        </div>
+
+        <button id="logout-button" class="secondary-button">
+            Logout
+        </button>
+
+    </section>
+
+</main>
+
+<footer class="bot">
+</footer>
+
+</body>
+</html>
